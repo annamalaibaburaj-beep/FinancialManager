@@ -1,0 +1,14 @@
+{
+  "annual_salary": 75000,
+  "monthly_income": 6250,
+  "bonus": 5000,
+  "side_income": 1000,
+  "savings_rate": 20,
+  "current_savings": 50000,
+  "expenses_monthly": 4500,
+  "debt_amount": 25000,
+  "debt_interest_rate": 5.5,
+  "employment_type": "Full-time",
+  "industry": "Technology",
+  "years_experience": 5
+}
